@@ -12715,42 +12715,86 @@
 2026-11-13;ceniza-en-la-boca;Ceniza en la boca;;6;494;79;2;89426;;14262;ICAA cine español
 2026-11-13;viaje-al-pais-de-los-blancos;Viaje al país de los blancos;;21;405;58;1;772767;0;117559;ICAA cine español
 2026-11-13;corredora;Corredora;;25;50;10;1;81596;;14003;ICAA cine español
-2026-11-20;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;1;3722742;453457;350;3722742;;453457;ICAA
-2026-11-20;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;2;2;546452;70946;318;1742225;;239731;ICAA
-2026-11-20;bola-negra;La bola negra;3;9;421312;50368;321;40538376;;5986695;ICAA
-2026-11-20;el-gato-con-sombrero;El gato con sombrero;4;3;389327;51663;335;2035954;;276770;ICAA
-2026-11-20;ruega-por-nosotras;Ruega por nosotras;5;3;366912;49971;329;2266544;;346449;ICAA
-2026-11-20;el-director;El director;6;1;337700;43840;301;345970;;44970;ICAA
-2026-11-20;wild-horse-nine;Wild Horse Nine;7;2;226612;28272;192;868544;;122437;ICAA
-2026-11-20;el-mal-padre;El mal padre;8;1;168206;23354;196;179780;;25535;ICAA
-2026-11-20;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;9;2;149293;20875;234;356802;;50943;ICAA
-2026-11-20;wildwood;Wildwood: El bosque salvaje;10;5;136550;19840;154;1526190;;216650;ICAA
-2026-11-20;en-el-corazon-de-la-bestia;En el corazón de la bestia;11;9;120955;14788;191;8071147;;1191855;ICAA
-2026-11-20;como-robar-un-banco;Cómo Robar Un Banco;12;2;91791;11922;282;520382;;73597;ICAA
-2026-11-20;rose;Rose;13;1;37423;5429;72;38556;;5630;ICAA
-2026-11-20;sacamantecas;Sacamantecas;14;3;31653;4626;70;632401;;98920;ICAA
+2026-11-20;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;1;3722742;453457;350;3722742;1317333;453457;ICAA
+2026-11-20;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;2;2;546452;70946;318;1742225;201247;239731;ICAA
+2026-11-20;bola-negra;La bola negra;3;9;421312;50368;321;40538376;215899;5986695;ICAA
+2026-11-20;el-gato-con-sombrero;El gato con sombrero;4;3;389327;51663;335;2035954;50180;276770;ICAA
+2026-11-20;ruega-por-nosotras;Ruega por nosotras;5;3;366912;49971;329;2266544;301900;346449;ICAA
+2026-11-20;el-director;El director;6;1;337700;43840;301;345970;329907;44970;ICAA
+2026-11-20;wild-horse-nine;Wild Horse Nine;7;2;226612;28272;192;868544;164278;122437;ICAA
+2026-11-20;el-mal-padre;El mal padre;8;1;168206;23354;196;179780;188604;25535;ICAA
+2026-11-20;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;9;2;149293;20875;234;356802;17660;50943;ICAA
+2026-11-20;wildwood;Wildwood: El bosque salvaje;10;5;136550;19840;154;1526190;0;216650;ICAA
+2026-11-20;en-el-corazon-de-la-bestia;En el corazón de la bestia;11;9;120955;14788;191;8071147;45842;1191855;ICAA
+2026-11-20;como-robar-un-banco;Cómo Robar Un Banco;12;2;91791;11922;282;520382;39984;73597;ICAA
+2026-11-20;rose;Rose;13;1;37423;5429;72;38556;35051;5630;ICAA
+2026-11-20;sacamantecas;Sacamantecas;14;3;31653;4626;70;632401;29363;98920;ICAA
 2026-11-20;clayface;Clayface;15;5;26308;3073;80;1895995;;268934;ICAA
-2026-11-20;la-otra-madre;La otra madre;16;7;21898;2673;62;3240319;;490741;ICAA
-2026-11-20;citas-la-pelicula;Citas: la película;17;1;21147;2716;92;21147;;2716;ICAA
-2026-11-20;superthings-la-pelicula;Superthings: la película;18;5;20512;2940;73;678034;;97587;ICAA
+2026-11-20;la-otra-madre;La otra madre;16;7;21898;2673;62;3240319;10816;490741;ICAA
+2026-11-20;citas-la-pelicula;Citas: la película;17;1;21147;2716;92;21147;13931;2716;ICAA
+2026-11-20;superthings-la-pelicula;Superthings: la película;18;5;20512;2940;73;678034;1226;97587;ICAA
 2026-11-20;adolescencia-sexo-y-muerte-en-camp-miasma;Adolescencia, sexo y muerte en Campamento Miasma;19;1;20505;2874;86;29487;;4257;ICAA
-2026-11-20;karateka;Karateka;20;4;14896;2044;46;749682;;111303;ICAA
+2026-11-20;karateka;Karateka;20;4;14896;2044;46;749682;6720;111303;ICAA
 2026-11-20;sentido-y-sensibilidad-2026;Sentido y sensibilidad;21;5;13764;1647;26;1036932;;149615;ICAA
-2026-11-20;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;22;13;11695;1773;27;8180899;;1236204;ICAA
+2026-11-20;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;22;13;11695;1773;27;8180899;1557;1236204;ICAA
 2026-11-20;ooh-la-la-quien-lo-hubiera-pensado;Ooh La La! ¿Quién lo hubiera pensado?;23;1;12111;1638;63;12111;;1638;ICAA
-2026-11-20;arriba-tutto;Arriba Tutto;24;5;10717;1642;16;780429;;129789;ICAA
-2026-11-20;leones-en-invierno;Leones en invierno;25;5;10610;1550;43;1057673;;168034;ICAA
-2026-11-20;cronos-2026;Cronos;;12;5830;1279;3;2004170;;290070;ICAA cine español
-2026-11-20;el-ser-querido;El ser querido;;13;5179;621;13;4523222;;685244;ICAA cine español
-2026-11-20;la-maleta;La maleta;;6;1665;208;4;539853;;99695;ICAA cine español
-2026-11-20;fiesta-pagana;Fiesta Pagäna;;3;1521;207;6;67475;;9498;ICAA cine español
-2026-11-20;me-entiendes-o-te-lo-explico;¿Me entiendes o te lo explico?;;2;1033;164;15;37116;;5580;ICAA cine español
+2026-11-20;arriba-tutto;Arriba Tutto;24;5;10717;1642;16;780429;6026;129789;ICAA
+2026-11-20;leones-en-invierno;Leones en invierno;25;5;10610;1550;43;1057673;6546;168034;ICAA
+2026-11-20;cronos-2026;Cronos;;12;5830;1279;3;2004170;0;290070;ICAA cine español
+2026-11-20;el-ser-querido;El ser querido;;13;5179;621;13;4523222;3424;685244;ICAA cine español
+2026-11-20;la-maleta;La maleta;;6;1665;208;4;539853;1263;99695;ICAA cine español
+2026-11-20;fiesta-pagana;Fiesta Pagäna;;3;1521;207;6;67475;777;9498;ICAA cine español
+2026-11-20;me-entiendes-o-te-lo-explico;¿Me entiendes o te lo explico?;;2;1033;164;15;37116;1721;5580;ICAA cine español
 2026-11-20;las-ciegas-hormigas;Las ciegas hormigas;;7;541;78;2;129354;;22992;ICAA cine español
 2026-11-20;viva-2026;Viva;;23;406;58;1;217079;;32074;ICAA cine español
 2026-11-20;haciendo-amigos;Haciendo amigos;;20;335;67;3;1941236;;297951;ICAA cine español
 2026-11-20;un-plan-perfecto;Un plan perfecto;;11;200;25;2;530716;;80539;ICAA cine español
 2026-11-20;la-cena;La cena;;58;93;31;1;3689876;;601231;ICAA cine español
-2026-11-20;pioneras-solo-querian-jugar;Pioneras: Solo querían jugar;;24;60;11;1;129693;;21021;ICAA cine español
+2026-11-20;pioneras-solo-querian-jugar;Pioneras: Solo querían jugar;;24;60;11;1;129693;30;21021;ICAA cine español
 2026-11-20;la-buena-letra;La buena letra;;82;46;9;1;426266;;69692;ICAA cine español
 2026-11-20;viaje-al-pais-de-los-blancos;Viaje al país de los blancos;;22;14;2;1;772781;;117561;ICAA cine español
 2026-11-20;la-luz;La luz;;25;12;2;1;473659;;87866;ICAA cine español
+2026-11-27;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;2;1675583;205423;326;6715658;;856356;ICAA
+2026-11-27;hechizo-bienvenidos-a-hexe;Hechizo: Bienvenidos a Hexe;2;1;974660;128099;333;974660;;128099;ICAA
+2026-11-27;focker-in-law;Ahora los suegros son ellos;3;1;563884;72567;323;563884;;72567;ICAA
+2026-11-27;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;4;3;295129;38727;292;2238601;;310182;ICAA
+2026-11-27;bola-negra;La bola negra;5;10;242756;29038;294;40997031;;6049583;ICAA
+2026-11-27;el-director;El director;6;2;227205;29806;290;903082;;133106;ICAA
+2026-11-27;ruega-por-nosotras;Ruega por nosotras;7;4;208771;28583;296;2777215;;427461;ICAA
+2026-11-27;el-gato-con-sombrero;El gato con sombrero;8;4;136106;19479;300;2222240;;304024;ICAA
+2026-11-27;wild-horse-nine;Wild Horse Nine;9;3;133908;16474;131;1166730;;167396;ICAA
+2026-11-27;el-mal-padre;El mal padre;10;2;88872;12497;186;457256;;72976;ICAA
+2026-11-27;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;11;3;70452;9970;205;444914;;63891;ICAA
+2026-11-27;the-weight;Oro sin ley;12;1;57215;7872;97;57349;;7899;ICAA
+2026-11-27;en-el-corazon-de-la-bestia;En el corazón de la bestia;13;10;55159;6654;142;8172148;;1205700;ICAA
+2026-11-27;x-puella-magi-madoka-magica-la-noche-de-walpurgis-el-ascenso;Puella Magi Madoka Magica. La noche de Walpurgis. El Ascenso;14;1;53281;6713;41;53281;;6713;ICAA
+2026-11-27;the-adventures-of-cliff-booth;Las nuevas desventuras de Cliff Booth;15;1;48040;3654;7;61697;;4874;ICAA
+2026-11-27;hermanas-2026;Hermanas;16;1;32186;4655;84;40131;;6239;ICAA
+2026-11-27;sanguine;Sanguine;17;1;29072;3964;76;29541;;4042;ICAA
+2026-11-27;wildwood;Wildwood: El bosque salvaje;18;6;27243;3425;76;1553433;;220075;ICAA
+2026-11-27;como-robar-un-banco;Cómo Robar Un Banco;19;3;16476;2202;103;576842;;82473;ICAA
+2026-11-27;rose;Rose;20;2;14492;2001;47;88099;;14095;ICAA
+2026-11-27;la-otra-madre;La otra madre;21;8;13373;1601;40;3264508;;493877;ICAA
+2026-11-27;polar-express;Polar Express;22;1148;9914;729;1;5730738;;1113126;ICAA
+2026-11-27;la-odisea-2024;La Odisea;23;20;9843;853;9;39624150;;5076842;ICAA
+2026-11-27;sacamantecas;Sacamantecas;24;4;9303;1360;18;671067;;105679;ICAA
+2026-11-27;superthings-la-pelicula;Superthings: la película;25;6;7109;1159;39;686369;;98955;ICAA
+2026-11-27;karateka;Karateka;;5;6211;961;7;762613;;113387;ICAA cine español
+2026-11-27;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;;14;3077;518;17;8185533;;1237012;ICAA cine español
+2026-11-27;citas-la-pelicula;Citas: la película;;2;3187;427;27;38265;;5544;ICAA cine español
+2026-11-27;leones-en-invierno;Leones en invierno;;6;2391;331;20;1066610;;169515;ICAA cine español
+2026-11-27;el-ser-querido;El ser querido;;14;2080;280;9;4528726;;686143;ICAA cine español
+2026-11-27;arriba-tutto;Arriba Tutto;;6;1850;400;5;788305;;131267;ICAA cine español
+2026-11-27;pioneras-solo-querian-jugar;Pioneras: Solo querían jugar;;25;705;97;1;130428;;21125;ICAA cine español
+2026-11-27;escape-room-2-2026;Escape Room 2;;8;609;206;1;135238;;20169;ICAA cine español
+2026-11-27;la-maleta;La maleta;;7;526;101;1;541642;;100114;ICAA cine español
+2026-11-27;yo-no-morire-de-amor;Yo no moriré de amor;;30;425;94;2;171604;;28374;ICAA cine español
+2026-11-27;fiesta-pagana;Fiesta Pagäna;;4;246;35;1;68498;;9667;ICAA cine español
+2026-11-27;la-gallina-turuleca;La gallina Turuleca;;361;160;40;1;779788;;132510;ICAA cine español
+2026-11-27;mala-bestia;Mala bestia;;18;136;17;1;13741;;2296;ICAA cine español
+2026-11-27;solo-una-vez;Solo una vez;;286;125;25;1;26426;;4825;ICAA cine español
+2026-11-27;ceniza-en-la-boca;Ceniza en la boca;;8;133;29;1;91064;;14551;ICAA cine español
+2026-11-27;me-entiendes-o-te-lo-explico;¿Me entiendes o te lo explico?;;3;132;27;1;38969;;5915;ICAA cine español
+2026-11-27;cronos-2026;Cronos;;13;29;5;1;2004199;;290075;ICAA cine español
+2026-11-27;historias-del-buen-valle;Historias del buen valle;;42;23;5;1;72485;;11738;ICAA cine español
+2026-11-27;calle-malaga;Calle Málaga;;35;18;4;1;865474;;141034;ICAA cine español
