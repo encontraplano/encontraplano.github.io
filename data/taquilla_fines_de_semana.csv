@@ -12754,24 +12754,24 @@
 2026-11-20;la-buena-letra;La buena letra;;82;46;9;1;426266;;69692;ICAA cine español
 2026-11-20;viaje-al-pais-de-los-blancos;Viaje al país de los blancos;;22;14;2;1;772781;;117561;ICAA cine español
 2026-11-20;la-luz;La luz;;25;12;2;1;473659;;87866;ICAA cine español
-2026-11-27;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;2;1675583;205423;326;6715658;;856356;ICAA
-2026-11-27;hechizo-bienvenidos-a-hexe;Hechizo: Bienvenidos a Hexe;2;1;974660;128099;333;974660;;128099;ICAA
-2026-11-27;focker-in-law;Ahora los suegros son ellos;3;1;563884;72567;323;563884;;72567;ICAA
-2026-11-27;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;4;3;295129;38727;292;2238601;;310182;ICAA
-2026-11-27;bola-negra;La bola negra;5;10;242756;29038;294;40997031;;6049583;ICAA
-2026-11-27;el-director;El director;6;2;227205;29806;290;903082;;133106;ICAA
-2026-11-27;ruega-por-nosotras;Ruega por nosotras;7;4;208771;28583;296;2777215;;427461;ICAA
-2026-11-27;el-gato-con-sombrero;El gato con sombrero;8;4;136106;19479;300;2222240;;304024;ICAA
-2026-11-27;wild-horse-nine;Wild Horse Nine;9;3;133908;16474;131;1166730;;167396;ICAA
-2026-11-27;el-mal-padre;El mal padre;10;2;88872;12497;186;457256;;72976;ICAA
-2026-11-27;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;11;3;70452;9970;205;444914;;63891;ICAA
-2026-11-27;the-weight;Oro sin ley;12;1;57215;7872;97;57349;;7899;ICAA
-2026-11-27;en-el-corazon-de-la-bestia;En el corazón de la bestia;13;10;55159;6654;142;8172148;;1205700;ICAA
+2026-11-27;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;2;1675583;205423;326;6715658;640977;856356;ICAA
+2026-11-27;hechizo-bienvenidos-a-hexe;Hechizo: Bienvenidos a Hexe;2;1;974660;128099;333;974660;164065;128099;ICAA
+2026-11-27;focker-in-law;Ahora los suegros son ellos;3;1;563884;72567;323;563884;302405;72567;ICAA
+2026-11-27;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;4;3;295129;38727;292;2238601;127204;310182;ICAA
+2026-11-27;bola-negra;La bola negra;5;10;242756;29038;294;40997031;159985;6049583;ICAA
+2026-11-27;el-director;El director;6;2;227205;29806;290;903082;242449;133106;ICAA
+2026-11-27;ruega-por-nosotras;Ruega por nosotras;7;4;208771;28583;296;2777215;204698;427461;ICAA
+2026-11-27;el-gato-con-sombrero;El gato con sombrero;8;4;136106;19479;300;2222240;16650;304024;ICAA
+2026-11-27;wild-horse-nine;Wild Horse Nine;9;3;133908;16474;131;1166730;108242;167396;ICAA
+2026-11-27;el-mal-padre;El mal padre;10;2;88872;12497;186;457256;148251;72976;ICAA
+2026-11-27;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;11;3;70452;9970;205;444914;13603;63891;ICAA
+2026-11-27;the-weight;Oro sin ley;12;1;57215;7872;97;57349;54766;7899;ICAA
+2026-11-27;en-el-corazon-de-la-bestia;En el corazón de la bestia;13;10;55159;6654;142;8172148;27821;1205700;ICAA
 2026-11-27;puella-magi-madoka-magica-la-noche-de-walpurgis-el-ascenso;Puella Magi Madoka Magica. La noche de Walpurgis. El ascenso;14;1;53281;6713;41;53281;;6713;ICAA
-2026-11-27;the-adventures-of-cliff-booth;Las nuevas desventuras de Cliff Booth;15;1;48040;3654;7;61697;;4874;ICAA
+2026-11-27;the-adventures-of-cliff-booth;Las nuevas desventuras de Cliff Booth;15;1;48040;3654;7;61697;20362;4874;ICAA
 2026-11-27;hermanas-2026;Hermanas;16;1;32186;4655;84;40131;;6239;ICAA
 2026-11-27;sanguine;Sanguine;17;1;29072;3964;76;29541;;4042;ICAA
-2026-11-27;wildwood;Wildwood: El bosque salvaje;18;6;27243;3425;76;1553433;;220075;ICAA
+2026-11-27;wildwood;Wildwood: El bosque salvaje;18;6;27243;3425;76;1553433;15241;220075;ICAA
 2026-11-27;como-robar-un-banco;Cómo Robar Un Banco;19;3;16476;2202;103;576842;;82473;ICAA
 2026-11-27;rose;Rose;20;2;14492;2001;47;88099;;14095;ICAA
 2026-11-27;la-otra-madre;La otra madre;21;8;13373;1601;40;3264508;;493877;ICAA
@@ -12798,3 +12798,28 @@
 2026-11-27;cronos-2026;Cronos;;13;29;5;1;2004199;;290075;ICAA cine español
 2026-11-27;historias-del-buen-valle;Historias del buen valle;;42;23;5;1;72485;;11738;ICAA cine español
 2026-11-27;calle-malaga;Calle Málaga;;35;18;4;1;865474;;141034;ICAA cine español
+2026-12-04;los-juegos-del-hambre-amanecer-en-la-cosecha;Los Juegos del Hambre: Amanecer en la cosecha;1;3;1169364;139218;324;8525999;;1091810;ICAA
+2026-12-04;hechizo-bienvenidos-a-hexe;Hechizo: Bienvenidos a Hexe;2;2;786189;103843;349;1924914;;258239;ICAA
+2026-12-04;focker-in-law;Ahora los suegros son ellos;3;2;410764;51161;329;1277053;;173844;ICAA
+2026-12-04;scrooge-y-los-fantasmas-de-la-navidad;Scrooge y los fantasmas de la Navidad;4;4;256691;32930;277;2622496;;363631;ICAA
+2026-12-04;desposados;Desposados;5;1;240689;31446;291;240689;;31446;ICAA
+2026-12-04;bola-negra;La bola negra;6;11;232903;28027;235;41389919;;6102599;ICAA
+2026-12-04;el-director;El director;7;3;219824;28540;226;1365355;;204689;ICAA
+2026-12-04;spider-man-4;Spider-Man: Brand New Day;8;19;189374;23267;185;40596410;;5475596;ICAA
+2026-12-04;club-kid;Club Kid;9;1;183333;23963;252;205761;;27156;ICAA
+2026-12-04;fatherland;Fatherland;10;1;173200;23010;127;187895;;25809;ICAA
+2026-12-04;ruega-por-nosotras;Ruega por nosotras;11;5;154458;20496;217;3136371;;483601;ICAA
+2026-12-04;noche-de-paz-2;Noche de paz 2;12;1;143685;18889;260;143685;;18889;ICAA
+2026-12-04;burundanga;Burundanga;13;1;119532;15425;265;119532;;15425;ICAA
+2026-12-04;wild-horse-nine;Wild Horse Nine;14;4;100567;12278;65;1375539;;198326;ICAA
+2026-12-04;el-gato-con-sombrero;El gato con sombrero;15;5;77081;10940;229;2315971;;317651;ICAA
+2026-12-04;el-mal-padre;El mal padre;16;3;56861;8050;85;662368;;108355;ICAA
+2026-12-04;dune-2020;Dune;17;273;50074;7239;157;8452950;;1398938;ICAA
+2026-12-04;ratones-al-ataque-operacion-navidad;Ratones al ataque: Operación Navidad;18;4;48775;7216;169;507292;;73525;ICAA
+2026-12-04;primavera;Primavera;19;1;47000;6143;66;56242;;7727;ICAA
+2026-12-04;dune-parte-2;Dune: Parte Dos;20;145;33979;4908;157;13929323;;1836311;ICAA
+2026-12-04;the-adventures-of-cliff-booth;Las nuevas desventuras de Cliff Booth;21;2;29994;2276;8;112053;;8906;ICAA
+2026-12-04;en-el-corazon-de-la-bestia;En el corazón de la bestia;22;11;26442;3105;67;8226411;;1213062;ICAA
+2026-12-04;the-weight;Oro sin ley;23;2;21730;3136;77;133845;;20910;ICAA
+2026-12-04;wildwood;Wildwood: El bosque salvaje;24;7;16032;2080;33;1584706;;224611;ICAA
+2026-12-04;x-momonsters-pelicula-de-navidad;Momonsters. Pelicula de Navidad;25;1;12644;1843;85;12644;;1843;ICAA
