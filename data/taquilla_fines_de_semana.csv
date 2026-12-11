@@ -12769,7 +12769,7 @@
 2026-11-27;en-el-corazon-de-la-bestia;En el corazón de la bestia;13;10;55159;6654;142;8172148;27821;1205700;ICAA
 2026-11-27;puella-magi-madoka-magica-la-noche-de-walpurgis-el-ascenso;Puella Magi Madoka Magica. La noche de Walpurgis. El ascenso;14;1;53281;6713;41;53281;;6713;ICAA
 2026-11-27;the-adventures-of-cliff-booth;Las nuevas desventuras de Cliff Booth;15;1;48040;3654;7;61697;20362;4874;ICAA
-2026-11-27;hermanas-2026;Hermanas;16;1;32186;4655;84;40131;;6239;ICAA
+2026-11-27;hermanas-2026;Hermanas;16;1;32186;4655;84;40131;42112;6239;ICAA
 2026-11-27;sanguine;Sanguine;17;1;29072;3964;76;29541;;4042;ICAA
 2026-11-27;wildwood;Wildwood: El bosque salvaje;18;6;27243;3425;76;1553433;15241;220075;ICAA
 2026-11-27;como-robar-un-banco;Cómo Robar Un Banco;19;3;16476;2202;103;576842;;82473;ICAA
@@ -12777,17 +12777,17 @@
 2026-11-27;la-otra-madre;La otra madre;21;8;13373;1601;40;3264508;;493877;ICAA
 2026-11-27;polar-express;Polar Express;22;1148;9914;729;1;5730738;;1113126;ICAA
 2026-11-27;la-odisea-2024;La Odisea;23;20;9843;853;9;39624150;;5076842;ICAA
-2026-11-27;sacamantecas;Sacamantecas;24;4;9303;1360;18;671067;;105679;ICAA
-2026-11-27;superthings-la-pelicula;Superthings: la película;25;6;7109;1159;39;686369;;98955;ICAA
-2026-11-27;karateka;Karateka;;5;6211;961;7;762613;;113387;ICAA cine español
-2026-11-27;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;;14;3077;518;17;8185533;;1237012;ICAA cine español
-2026-11-27;citas-la-pelicula;Citas: la película;;2;3187;427;27;38265;;5544;ICAA cine español
-2026-11-27;leones-en-invierno;Leones en invierno;;6;2391;331;20;1066610;;169515;ICAA cine español
-2026-11-27;el-ser-querido;El ser querido;;14;2080;280;9;4528726;;686143;ICAA cine español
-2026-11-27;arriba-tutto;Arriba Tutto;;6;1850;400;5;788305;;131267;ICAA cine español
+2026-11-27;sacamantecas;Sacamantecas;24;4;9303;1360;18;671067;12040;105679;ICAA
+2026-11-27;superthings-la-pelicula;Superthings: la película;25;6;7109;1159;39;686369;325;98955;ICAA
+2026-11-27;karateka;Karateka;;5;6211;961;7;762613;980;113387;ICAA cine español
+2026-11-27;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;;14;3077;518;17;8185533;2036;1237012;ICAA cine español
+2026-11-27;citas-la-pelicula;Citas: la película;;2;3187;427;27;38265;2911;5544;ICAA cine español
+2026-11-27;leones-en-invierno;Leones en invierno;;6;2391;331;20;1066610;3334;169515;ICAA cine español
+2026-11-27;el-ser-querido;El ser querido;;14;2080;280;9;4528726;1206;686143;ICAA cine español
+2026-11-27;arriba-tutto;Arriba Tutto;;6;1850;400;5;788305;1461;131267;ICAA cine español
 2026-11-27;pioneras-solo-querian-jugar;Pioneras: Solo querían jugar;;25;705;97;1;130428;;21125;ICAA cine español
 2026-11-27;escape-room-2-2026;Escape Room 2;;8;609;206;1;135238;;20169;ICAA cine español
-2026-11-27;la-maleta;La maleta;;7;526;101;1;541642;;100114;ICAA cine español
+2026-11-27;la-maleta;La maleta;;7;526;101;1;541642;30;100114;ICAA cine español
 2026-11-27;yo-no-morire-de-amor;Yo no moriré de amor;;30;425;94;2;171604;;28374;ICAA cine español
 2026-11-27;fiesta-pagana;Fiesta Pagäna;;4;246;35;1;68498;;9667;ICAA cine español
 2026-11-27;la-gallina-turuleca;La gallina Turuleca;;361;160;40;1;779788;;132510;ICAA cine español
@@ -12822,4 +12822,20 @@
 2026-12-04;en-el-corazon-de-la-bestia;En el corazón de la bestia;22;11;26442;3105;67;8226411;;1213062;ICAA
 2026-12-04;the-weight;Oro sin ley;23;2;21730;3136;77;133845;;20910;ICAA
 2026-12-04;wildwood;Wildwood: El bosque salvaje;24;7;16032;2080;33;1584706;;224611;ICAA
-2026-12-04;x-momonsters-pelicula-de-navidad;Momonsters. Pelicula de Navidad;25;1;12644;1843;85;12644;;1843;ICAA
+2026-12-04;momonsters-la-pelicula-de-navidad;Momonsters. La película de Navidad;25;1;12644;1843;85;12644;;1843;ICAA
+2026-12-04;hermanas-2026;Hermanas;;2;12167;1765;32;94410;;15782;ICAA cine español
+2026-12-04;sacamantecas;Sacamantecas;;5;7432;1144;8;690539;;109110;ICAA cine español
+2026-12-04;superthings-la-pelicula;Superthings: la película;;7;2222;440;15;688916;;99447;ICAA cine español
+2026-12-04;el-ser-querido;El ser querido;;15;1309;148;10;4531241;;686500;ICAA cine español
+2026-12-04;tadeo-jones-y-la-lampara-maravillosa;Tadeo Jones y la lámpara maravillosa;;15;937;203;11;8188506;;1237633;ICAA cine español
+2026-12-04;leones-en-invierno;Leones en invierno;;7;826;160;7;1070770;;170330;ICAA cine español
+2026-12-04;karateka;Karateka;;6;709;123;4;764302;;113663;ICAA cine español
+2026-12-04;arriba-tutto;Arriba Tutto;;7;636;106;1;790402;;131652;ICAA cine español
+2026-12-04;la-maleta;La maleta;;8;329;76;1;542001;;100196;ICAA cine español
+2026-12-04;citas-la-pelicula;Citas: la película;;3;295;39;4;41471;;6079;ICAA cine español
+2026-12-04;viaje-al-pais-de-los-blancos;Viaje al país de los blancos;;24;240;40;1;773021;;117601;ICAA cine español
+2026-12-04;tres-adioses;Tres adioses;;44;196;44;1;1317199;;205894;ICAA cine español
+2026-12-04;antes-de-nos;Antes de Nós;;81;160;40;1;99899;;18960;ICAA cine español
+2026-12-04;sorda;Sorda;;88;142;28;1;750645;;125526;ICAA cine español
+2026-12-04;la-lucha;La lucha;;45;123;26;1;59647;;9457;ICAA cine español
+2026-12-04;enjambre-2026;Enjambre;;14;16;2;1;30200;;5270;ICAA cine español
